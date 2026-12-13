@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 
 <h2 align="center">
-I'm a Data Scientist  💻!
+I'm a AI and Data Science Engineer  💻!
 </h2> 
 
 I love the entire process of developing models. I love the challenge of finding caches and spending time to meet new people. 
@@ -36,6 +36,7 @@ I love the entire process of developing models. I love the challenge of finding 
 
 ## 🔭 I'm currently working on
 
+- Multi Agentic Systems
 - My old projects
 - Deep Learning
 - Gen AI
@@ -45,7 +46,8 @@ I love the entire process of developing models. I love the challenge of finding 
 
 ## 🌱 I'm currently learning
 
-- 📱 Deep Learning
+- Agentic AI
+- Deep Learning
 - Statistics
 - Computer Vision  
 
